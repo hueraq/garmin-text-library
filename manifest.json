@@ -1,0 +1,24 @@
+{
+    "schema":  1,
+    "baseUrl":  "https://johnsmith.github.io/garmin-text-library",
+    "files":  [
+                  {
+                      "id":  "raven",
+                      "title":  "raven",
+                      "revision":  "90c3153c2032",
+                      "bytes":  6613,
+                      "chars":  6387,
+                      "prefix":  "raven-90c3153c2032",
+                      "partCount":  1
+                  },
+                  {
+                      "id":  "topielec",
+                      "title":  "topielec",
+                      "revision":  "3744574cbeed",
+                      "bytes":  1005,
+                      "chars":  929,
+                      "prefix":  "topielec-3744574cbeed",
+                      "partCount":  1
+                  }
+              ]
+}
